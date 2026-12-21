@@ -1,0 +1,1 @@
+public record Difficulty(string Name, int Min, int Max, int Attempts);
